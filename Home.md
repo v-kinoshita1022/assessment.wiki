@@ -6,3 +6,4 @@
 Chrome でしか動作しません。
 
 改行１  改行2  　あ
+[ニコニコ動画](http//:www.nicovideo.jp)
